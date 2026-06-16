@@ -1,9 +1,0 @@
-text,label
-"Verify your account immediately at http://fakebank.com",phishing
-"Your password expires today click here",phishing
-"Win a free iPhone now",phishing
-"Meeting at 3 PM tomorrow",safe
-"Project submission deadline extended",safe
-"Let's have lunch today",safe
-"Invoice attached for review",safe
-"Update your banking details now",phishing
